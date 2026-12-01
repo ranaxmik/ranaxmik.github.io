@@ -1,0 +1,19 @@
+:root { --paper:#fff7f0; --card:#fff; --ink:#4a3b3f; --soft:#8c7a7f; --accent:#ef7c9e; --pink:#ffdce6; --dots:#ebd9d2; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); background-color: var(--paper);
+  background-image: radial-gradient(var(--dots) 1.4px, transparent 1.5px); background-size: 24px 24px;
+  font: 18px/1.6 "Segoe Print", "Comic Sans MS", "Chalkboard SE", cursive, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 32px 18px 56px; text-align: center; }
+.tape { width: 110px; height: 28px; margin: 0 auto -6px; transform: rotate(-4deg); background: repeating-linear-gradient(135deg, #ffb7cb 0 8px, #ffd1de 8px 16px); opacity: .9; border-radius: 3px; }
+h1 { font-size: 3rem; margin: 6px 0 0; font-family: "Segoe Script", "Brush Script MT", cursive; }
+h2 { font-size: 1.3rem; margin: 0 0 8px; }
+.tag { color: var(--soft); margin: 0 0 28px; }
+.card { background: var(--card); border: 2px dashed var(--accent); border-radius: 18px; padding: 18px 22px; margin: 18px 0; text-align: left; box-shadow: 4px 5px 0 var(--pink); }
+.card ul { padding-left: 1.2em; margin: 8px 0 0; }
+.card li { margin: 6px 0; }
+a { color: var(--accent); }
+footer { margin-top: 28px; color: var(--soft); font-size: .9rem; }
+.policy { text-align: left; }
+.policy h2 { margin-top: 28px; }
